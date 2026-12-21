@@ -4,10 +4,8 @@
 
 ## 订阅地址
 
-- 域名规则：https://cdn.jsdelivr.net/gh/用户名/dajiejie-rules@main/hosts.txt
-- 路径规则：https://cdn.jsdelivr.net/gh/用户名/dajiejie-rules@main/loon.lsr
-
-（把「用户名」换成你自己的 GitHub 用户名）
+- 域名规则：https://cdn.jsdelivr.net/gh/wangxun996/dajiejie-rules@main/hosts.txt
+- 路径规则：https://cdn.jsdelivr.net/gh/wangxun996/dajiejie-rules@main/loon.lsr
 
 ## 内容
 
