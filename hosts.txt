@@ -55,3 +55,67 @@ afp.alicdn.com
 adgain.cn
 adgainai.com
 tianmuads.com
+
+# 腾讯优量汇 GDT
+sdk.e.qq.com
+sdkreport.e.qq.com
+tangram.e.qq.com
+a.gdt.qq.com
+c.gdt.qq.com
+mi.gdt.qq.com
+rpt.gdt.qq.com
+v.gdt.qq.com
+win.gdt.qq.com
+qzs.gdtimg.com
+pgdt.ugdtimg.com
+# 字节穿山甲 / GroMore
+api-access.pangolin-sdk-toutiao.com
+api-access.pangolin-sdk-toutiao1.com
+api-access.pangolin-sdk-toutiao-b.com
+log-api.pangolin-sdk-toutiao.com
+gromore.pangolin-sdk-toutiao.com
+gromore.pangolin-sdk-toutiao-b.com
+pangolin-dsp-toutiao.com
+pglstatp-toutiao.com
+ad.toutiao.com
+extlog.snssdk.com
+mcs.snssdk.com
+# 快手广告联盟
+open.e.kuaishou.com
+open.e.kuaishou.cn
+adtrack.e.kuaishou.com
+adukwai.com
+adkwai.com
+open.kuaishouzt.com
+# 百度百青藤 / 百度联盟 / 百度统计
+mobads.baidu.com
+mobads-logs.baidu.com
+cpro.baidu.com
+pos.baidu.com
+cbjs.baidu.com
+ada.baidu.com
+hm.baidu.com
+kstj.baidu.com
+dig.bdurl.net
+# 聚合与其它广告 SDK
+anythinktech.com
+toponad.com
+toponadss.com
+mintegral.com
+yfanads.com
+tencent-ssp.66mobi.com
+ssp.iytcdn.com
+missile.iytcdn.com
+# 统计与归因
+cnzz.com
+51.la
+app.appsflyer.com
+events.appsflyer.com
+app.adjust.com
+s2s.adjust.com
+api.growingio.com
+assets.growingio.com
+sdk.talkingdata.com
+static.sensorsdata.cn
+android.bugly.qq.com
+ios.bugly.qq.com
