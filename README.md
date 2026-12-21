@@ -10,7 +10,10 @@
 ## 内容
 
 - 厂商广告域：小米 / 华为 / 荣耀 / OPPO / vivo / 三星
-- 统计埋点域：友盟 / 腾讯 / 京东 / 阿里 / UC / 数盟 / 风控
+- 主流广告联盟：腾讯优量汇 / 字节穿山甲 / 快手广告联盟 / 百度百青藤 / 阿里 Tanx
+- 聚合与其它广告 SDK：AnyThink（TopOn）/ Mintegral 等
+- 统计埋点域：友盟 / 腾讯 / 京东 / 阿里 / UC / 数盟 / 风控 / 百度统计 / CNZZ / GrowingIO / TalkingData
+- 归因与崩溃上报：AppsFlyer / Adjust / Bugly
 - 贴吧统计路径（只拦上报，不动图片与内容）
 
 ## 维护
